@@ -1,13 +1,15 @@
-const { fontFamily } = require('tailwindcss/defaultTheme');
+const lockdevPreset = require('./src/styles/brand/lockdev-tailwind-preset.cjs');
 
 module.exports = {
-	mode: 'jit', // ⚠ Make sure to have this
+	mode: 'jit',
+	presets: [lockdevPreset],
 	purge: ['./src/**/*.svelte'],
-	darkMode: false, // or 'media' or 'class'
+	darkMode: false,
 	theme: {
 		fontFamily: {
 			sans: ['Poppins', 'sans-serif'],
-			serif: ['Playfair Display', 'serif']
+			serif: ['Playfair Display', 'serif'],
+			mono: ['Fira Mono', 'monospace']
 		},
 		container: {
 			center: true

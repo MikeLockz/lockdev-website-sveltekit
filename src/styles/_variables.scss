@@ -1,13 +1,13 @@
-// colors
-$bold_bg: #333;
-$soft_bg: #eee;
-$plain_bg: #fff;
+// Global LockDev design tokens (synced from lockdev-docs/design-system/tokens.json)
+$bold_bg: var(--ld-stone-700, #33312e);
+$soft_bg: var(--ld-bg-subtle-light, #efeeec);
+$plain_bg: var(--ld-surface-light, #ffffff);
 
-$primary: #333;
-$contrast: #fff;
+$primary: var(--ld-accent-light, #23211f);
+$contrast: var(--ld-accent-fg-light, #ffffff);
 
-$text: #333;
-$text_contrast: #fff;
+$text: var(--ld-text-light, #1c1b19);
+$text_contrast: var(--ld-text-inverse-light, #f7f6f4);
 
 // breakpoints
 $sm: 768px;

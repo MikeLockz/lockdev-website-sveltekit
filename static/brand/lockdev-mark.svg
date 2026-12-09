@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="LockDev">
+  <rect x="11" y="27" width="42" height="30" rx="4" stroke="currentColor" stroke-width="3.25"/>
+  <path d="M21 27V19C21 12.925 25.925 8 32 8C38.075 8 43 12.925 43 19V27" stroke="currentColor" stroke-width="3.25" stroke-linecap="round"/>
+  <circle cx="32" cy="40" r="3.5" stroke="currentColor" stroke-width="3"/>
+  <path d="M32 43.5V49" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+</svg>
