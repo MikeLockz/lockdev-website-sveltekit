@@ -1,0 +1,54 @@
+/* AUTO-GENERATED from lockdev-docs/design-system/tokens.json — DO NOT EDIT DIRECTLY.
+ * Edit tokens.json and run: python3 design-system/build.py --sync
+ */
+
+/* Maps LockDev global tokens (--ld-*) onto Tailwind v4 / shadcn/ui variables
+ * used by Pocket ID (id.lockdev.com), Tinyauth (gate.lockdev.com), and custom React/Svelte apps.
+ */
+:root {
+  --font-sans: var(--ld-font-sans);
+  --font-serif: var(--ld-font-serif);
+  --font-mono: var(--ld-font-mono);
+  --radius: var(--ld-radius-md);
+
+  --background: var(--ld-bg-light);
+  --foreground: var(--ld-text-light);
+  --card: var(--ld-surface-light);
+  --card-foreground: var(--ld-text-light);
+  --popover: var(--ld-surface-light);
+  --popover-foreground: var(--ld-text-light);
+  --primary: var(--ld-accent-light);
+  --primary-foreground: var(--ld-accent-fg-light);
+  --secondary: var(--ld-bg-subtle-light);
+  --secondary-foreground: var(--ld-text-light);
+  --muted: var(--ld-bg-subtle-light);
+  --muted-foreground: var(--ld-text-muted-light);
+  --accent: var(--ld-accent-soft-light);
+  --accent-foreground: var(--ld-text-light);
+  --destructive: var(--ld-danger-light);
+  --border: var(--ld-border-light);
+  --input: var(--ld-border-strong-light);
+  --ring: var(--ld-focus-ring-light);
+}
+
+.dark,
+:root[data-ld-theme='dark'] {
+  --background: var(--ld-bg-dark);
+  --foreground: var(--ld-text-dark);
+  --card: var(--ld-surface-dark);
+  --card-foreground: var(--ld-text-dark);
+  --popover: var(--ld-surface-dark);
+  --popover-foreground: var(--ld-text-dark);
+  --primary: var(--ld-accent-dark);
+  --primary-foreground: var(--ld-accent-fg-dark);
+  --secondary: var(--ld-surface-raised-dark);
+  --secondary-foreground: var(--ld-text-dark);
+  --muted: var(--ld-surface-raised-dark);
+  --muted-foreground: var(--ld-text-muted-dark);
+  --accent: var(--ld-accent-soft-dark);
+  --accent-foreground: var(--ld-text-dark);
+  --destructive: var(--ld-danger-dark);
+  --border: var(--ld-border-dark);
+  --input: var(--ld-border-strong-dark);
+  --ring: var(--ld-focus-ring-dark);
+}
