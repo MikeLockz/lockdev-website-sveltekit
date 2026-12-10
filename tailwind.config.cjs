@@ -7,9 +7,9 @@ module.exports = {
 	darkMode: false,
 	theme: {
 		fontFamily: {
-			sans: ['Poppins', 'sans-serif'],
-			serif: ['Playfair Display', 'serif'],
-			mono: ['Fira Mono', 'monospace']
+			sans: ['IBM Plex Sans', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+			serif: ['Newsreader', 'Georgia', 'serif'],
+			mono: ['IBM Plex Mono', 'ui-monospace', 'monospace']
 		},
 		container: {
 			center: true

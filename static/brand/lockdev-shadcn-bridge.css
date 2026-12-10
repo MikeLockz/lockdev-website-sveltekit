@@ -6,8 +6,9 @@
  * used by Pocket ID (id.lockdev.com), Tinyauth (gate.lockdev.com), and custom React/Svelte apps.
  */
 :root {
-  --font-sans: var(--ld-font-sans);
-  --font-serif: var(--ld-font-serif);
+  --font-sans: var(--ld-font-ui);
+  --font-heading: var(--ld-font-heading);
+  --font-serif: var(--ld-font-editorial);
   --font-mono: var(--ld-font-mono);
   --radius: var(--ld-radius-md);
 

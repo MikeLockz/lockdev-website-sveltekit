@@ -6,9 +6,10 @@
   html {
     background-color: var(--ld-bg);
     color: var(--ld-text);
-    font-family: var(--ld-font-sans);
+    font-family: var(--ld-font-ui);
     font-size: 100%;
     line-height: var(--ld-leading-normal);
+    font-optical-sizing: auto;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }
@@ -44,6 +45,7 @@
 
   :where(code, pre, .ld-mono) {
     font-family: var(--ld-font-mono);
+    font-variant-numeric: tabular-nums;
     overflow-wrap: anywhere;
   }
 
@@ -149,36 +151,36 @@
   }
 
   .ld-display {
-    font-family: var(--ld-font-sans);
+    font-family: var(--ld-font-heading);
     font-size: var(--ld-text-display);
-    font-weight: 700;
+    font-weight: var(--ld-weight-bold, 700);
     line-height: var(--ld-leading-tight);
-    letter-spacing: -0.025em;
+    letter-spacing: var(--ld-tracking-display, -0.028em);
     color: var(--ld-text);
   }
 
   .ld-heading {
-    font-family: var(--ld-font-sans);
+    font-family: var(--ld-font-heading);
     font-size: var(--ld-text-xl);
-    font-weight: 600;
+    font-weight: var(--ld-weight-semibold, 600);
     line-height: var(--ld-leading-snug);
-    letter-spacing: -0.02em;
+    letter-spacing: var(--ld-tracking-heading, -0.02em);
     color: var(--ld-text);
   }
 
   .ld-subheading {
-    font-family: var(--ld-font-sans);
+    font-family: var(--ld-font-heading);
     font-size: var(--ld-text-lg);
-    font-weight: 600;
+    font-weight: var(--ld-weight-semibold, 600);
     line-height: var(--ld-leading-snug);
-    letter-spacing: -0.015em;
+    letter-spacing: var(--ld-tracking-tight, -0.015em);
     color: var(--ld-text);
   }
 
   /* Explicit opt-in editorial serif variant (for hero statements / pull-quotes only) */
   .ld-editorial,
   .ld-serif {
-    font-family: var(--ld-font-serif);
+    font-family: var(--ld-font-editorial);
     letter-spacing: var(--ld-tracking-tight);
   }
 
@@ -505,6 +507,7 @@
     inline-size: 100%;
     border-collapse: collapse;
     font-size: var(--ld-text-sm);
+    font-variant-numeric: tabular-nums;
   }
 
   .ld-table th,
@@ -555,5 +558,9 @@
 
   .ld-stack > * + * {
     margin-block-start: var(--ld-space-3);
+  }
+
+  .ld-tabular {
+    font-variant-numeric: tabular-nums;
   }
 }
