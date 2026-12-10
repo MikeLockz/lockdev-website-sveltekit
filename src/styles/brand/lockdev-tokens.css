@@ -9,24 +9,33 @@
     color-scheme: light dark;
 
     /* Typography */
-    --ld-font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
-    --ld-font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
-    --ld-font-mono: 'Fira Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --ld-font-ui: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    --ld-font-heading: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    --ld-font-editorial: 'Newsreader', Georgia, 'Times New Roman', serif;
+    --ld-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --ld-font-sans: var(--ld-font-ui);
+    --ld-font-serif: var(--ld-font-editorial);
+    --ld-weight-regular: 400;
+    --ld-weight-medium: 500;
+    --ld-weight-semibold: 600;
+    --ld-weight-bold: 700;
     --ld-text-xs: 0.75rem;
     --ld-text-sm: 0.875rem;
-    --ld-text-base: 0.96875rem;
+    --ld-text-base: 0.9375rem;
     --ld-text-md: 1.0625rem;
-    --ld-text-lg: 1.25rem;
-    --ld-text-xl: clamp(1.5rem, 1.25rem + 1.1vw, 2.125rem);
-    --ld-text-display: clamp(2rem, 1.5rem + 2.4vw, 3.25rem);
+    --ld-text-lg: 1.2rem;
+    --ld-text-xl: clamp(1.4rem, 1.2rem + 0.9vw, 1.875rem);
+    --ld-text-display: clamp(1.875rem, 1.45rem + 2vw, 3rem);
     --ld-leading-tight: 1.15;
-    --ld-leading-snug: 1.32;
-    --ld-leading-normal: 1.6;
-    --ld-leading-relaxed: 1.75;
+    --ld-leading-snug: 1.3;
+    --ld-leading-normal: 1.58;
+    --ld-leading-relaxed: 1.7;
+    --ld-tracking-display: -0.028em;
+    --ld-tracking-heading: -0.02em;
     --ld-tracking-tight: -0.015em;
-    --ld-tracking-normal: 0.01em;
-    --ld-tracking-wide: 0.08em;
-    --ld-tracking-eyebrow: 0.14em;
+    --ld-tracking-normal: 0em;
+    --ld-tracking-wide: 0.06em;
+    --ld-tracking-eyebrow: 0.12em;
 
     /* Spacing, Radii, Layout & Motion */
     --ld-space-1: 0.25rem;

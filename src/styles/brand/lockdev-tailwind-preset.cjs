@@ -5,9 +5,10 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        serif: ['Playfair Display', 'Georgia', 'Times New Roman', 'serif'],
-        sans: ['Poppins', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-        mono: ['Fira Mono', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
+        sans: ['var(--ld-font-ui)', 'sans-serif'],
+        heading: ['var(--ld-font-heading)', 'sans-serif'],
+        serif: ['var(--ld-font-editorial)', 'Georgia', 'serif'],
+        mono: ['var(--ld-font-mono)', 'monospace'],
       },
       colors: {
         lockdev: {
@@ -38,4 +39,4 @@ module.exports = {
     },
   },
 };
-/* Source families: serif='Playfair Display', Georgia, 'Times New Roman', serif | sans='Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif */
+/* Source families: ui='IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif | heading='IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif | editorial='Newsreader', Georgia, 'Times New Roman', serif | mono='IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace */
