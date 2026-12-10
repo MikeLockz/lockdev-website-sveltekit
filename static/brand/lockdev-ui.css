@@ -149,29 +149,37 @@
   }
 
   .ld-display {
-    font-family: var(--ld-font-serif);
+    font-family: var(--ld-font-sans);
     font-size: var(--ld-text-display);
     font-weight: 700;
     line-height: var(--ld-leading-tight);
-    letter-spacing: var(--ld-tracking-tight);
+    letter-spacing: -0.025em;
     color: var(--ld-text);
   }
 
   .ld-heading {
-    font-family: var(--ld-font-serif);
+    font-family: var(--ld-font-sans);
     font-size: var(--ld-text-xl);
-    font-weight: 700;
+    font-weight: 600;
     line-height: var(--ld-leading-snug);
-    letter-spacing: var(--ld-tracking-tight);
+    letter-spacing: -0.02em;
     color: var(--ld-text);
   }
 
   .ld-subheading {
-    font-family: var(--ld-font-serif);
+    font-family: var(--ld-font-sans);
     font-size: var(--ld-text-lg);
     font-weight: 600;
     line-height: var(--ld-leading-snug);
+    letter-spacing: -0.015em;
     color: var(--ld-text);
+  }
+
+  /* Explicit opt-in editorial serif variant (for hero statements / pull-quotes only) */
+  .ld-editorial,
+  .ld-serif {
+    font-family: var(--ld-font-serif);
+    letter-spacing: var(--ld-tracking-tight);
   }
 
   .ld-lead {
@@ -221,7 +229,7 @@
     flex: 0 0 auto;
     display: inline-grid;
     place-items: center;
-    font-family: var(--ld-font-serif);
+    font-family: var(--ld-font-sans);
     font-size: var(--ld-text-sm);
     font-weight: 700;
     background-color: var(--ld-accent);
