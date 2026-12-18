@@ -60,17 +60,19 @@
 		letter-spacing: 0.16em;
 		font-weight: 600;
 		margin-top: 18px;
+		text-wrap: balance;
 		color: rgba(24, 23, 21, 0.8);
 		@media (min-width: $sm) {
 			font-size: 16px;
 		}
 	}
 	.tagline {
-		max-width: 560px;
+		max-width: 760px;
 		margin: 18px auto 0;
 		font-size: 16px;
 		line-height: 1.55;
 		font-weight: 400;
+		text-wrap: balance;
 		color: rgba(24, 23, 21, 0.8);
 		@media (min-width: $sm) {
 			font-size: 18px;
