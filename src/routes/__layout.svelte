@@ -8,14 +8,21 @@
 
 <Header />
 
-<About />
+<main>
+	<slot />
 
-<Experience />
+	<About />
+
+	<Experience />
+</main>
 
 <Links />
 
-<footer />
-
 <style lang="scss" global>
 	$sm: 768px;
+	body {
+		font-family: var(--ld-font-ui, 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif);
+		color: $text;
+		background-color: $plain_bg;
+	}
 </style>
