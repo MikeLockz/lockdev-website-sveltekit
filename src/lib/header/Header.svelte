@@ -13,14 +13,23 @@
 
 <style lang="scss">
 	header {
-		background: #333333 url('/lockdev-bg.jpg') no-repeat center top;
+		background-color: #333333;
+		background-image: linear-gradient(
+				to bottom,
+				rgba(247, 246, 244, 0.55) 0%,
+				rgba(247, 246, 244, 0.2) 34%,
+				rgba(247, 246, 244, 0) 56%
+			),
+			url('/lockdev-bg.jpg');
+		background-repeat: no-repeat;
+		background-position: 28% bottom;
 		background-size: cover;
-		min-height: 75vh;
+		min-height: 78vh;
 
 		@media (min-width: $sm) {
-			min-height: 780px;
-			height: 82vh;
-			max-height: 920px;
+			background-position: center bottom;
+			min-height: 680px;
+			height: clamp(680px, 66.67vw, 1240px);
 		}
 	}
 
@@ -28,10 +37,10 @@
 		max-width: 900px;
 		text-align: center;
 		margin: 0 auto;
-		padding: 96px 24px 64px;
+		padding: 72px 24px 48px;
 
 		@media (min-width: $sm) {
-			padding-top: 150px;
+			padding-top: clamp(96px, 9vw, 150px);
 		}
 	}
 	h1 {
@@ -39,7 +48,7 @@
 		letter-spacing: -0.02em;
 		font-weight: 700;
 		line-height: 1.08;
-		color: rgba(24, 23, 21, 0.86);
+		color: rgba(24, 23, 21, 0.88);
 		@media (min-width: $sm) {
 			font-size: 84px;
 			line-height: 1.04;
@@ -51,7 +60,7 @@
 		letter-spacing: 0.16em;
 		font-weight: 600;
 		margin-top: 18px;
-		color: rgba(24, 23, 21, 0.78);
+		color: rgba(24, 23, 21, 0.8);
 		@media (min-width: $sm) {
 			font-size: 16px;
 		}
@@ -62,7 +71,7 @@
 		font-size: 16px;
 		line-height: 1.55;
 		font-weight: 400;
-		color: rgba(24, 23, 21, 0.78);
+		color: rgba(24, 23, 21, 0.8);
 		@media (min-width: $sm) {
 			font-size: 18px;
 		}
